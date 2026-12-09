@@ -28,7 +28,7 @@ Use **Export JSON** often. Browser storage belongs to one browser on one device.
 ## Fengshui layer
 The **Bank Sinarmas Fengshui Calendar 2027** is built in for all 365 days. It was transcribed from the printed calendar and includes:
 - each day's rating, using the bank's colours (red = Lucky Day, green = Ordinary Day, black = Unlucky Day)
-- the Chinese label shown on the day: lunar date, solar term or festival
+- the lunar date, solar term or festival shown on each day, all in English
 - favourable and unfavourable activities
 - the holidays listed in the calendar's footnotes
 
