@@ -26,18 +26,18 @@ Data is saved in `localStorage`:
 Use **Export JSON** often. Browser storage belongs to one browser on one device.
 
 ## Fengshui layer
-The built-in 2027 layer has these parts:
-- Lunar (Kongzili) dates, from the browser's Chinese calendar
-- Solar terms, calculated from the sun's position
-- Indonesian and Chinese observances. Islamic dates are estimates.
-- Lucky, Ordinary and Unlucky ratings with favourable and unfavourable activities. These use the traditional Tong Shu "12 Day Officers" method.
+The **Bank Sinarmas Fengshui Calendar 2027** is built in for all 365 days. It was transcribed from the printed calendar and includes:
+- each day's rating, using the bank's colours (red = Lucky Day, green = Ordinary Day, black = Unlucky Day)
+- the Chinese label shown on the day: lunar date, solar term or festival
+- favourable and unfavourable activities
+- the holidays listed in the calendar's footnotes
 
-**These are not the official Bank Sinarmas entries.** To use the official calendar, open **Backup & data → Import Fengshui JSON** and load a file in this format:
+Every lunar date in the transcription matches the lunar calendar Glow calculates for 2027, and all 24 solar terms match too.
+
+Other years (2028 and later) still show lunar dates, solar terms and observances that Glow works out itself, but they have no built-in ratings. You can add your own Fengshui note to any date, or import day entries from **Backup & data → Import Fengshui JSON**:
 ```json
-{ "2027-01-05": { "status": "Lucky", "lunar": "十一月廿八", "term": "小寒",
-                  "fav": ["Prayer"], "unfav": ["Moving"], "holidays": [] } }
+{ "2028-01-05": { "status": "Lucky", "fav": ["Prayer"], "unfav": ["Moving"], "holidays": [] } }
 ```
-Imported entries replace the computed ones. You can also add your own Fengshui note to any date in any year.
 
 ## Deploy to GitHub Pages
 1. Push `index.html` to a GitHub repository. Keep it at the root of the repo.
